@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InAmigos Foundation | NGO Awareness Page</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+    line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+    background:#2E7D32;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#FFC107;
+}
+
+/* HERO */
+
+.hero{
+    height:90vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url("https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#FFC107;
+    color:black;
+    padding:12px 30px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+/* SECTION */
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    color:#2E7D32;
+    margin-bottom:40px;
+    font-size:38px;
+}
+
+/* ABOUT */
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    font-size:18px;
+}
+
+/* PROJECTS */
+
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#2E7D32;
+    margin-bottom:10px;
+}
+
+/* IMPACT */
+
+.impact{
+    background:#2E7D32;
+    color:white;
+}
+
+.impact .section-title{
+    color:white;
+}
+
+.impact-stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.stat h2{
+    font-size:45px;
+}
+
+/* TEAM */
+
+.team-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.team-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.4s ease;
+}
+
+.team-card:hover{
+    transform:translateY(-10px);
+}
+
+.team-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.team-card h3{
+    color:#2E7D32;
+    margin-top:20px;
+    font-size:24px;
+}
+
+.team-card p{
+    padding:10px 20px 25px;
+    color:#555;
+    font-size:16px;
+}
+/* GALLERY */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* CTA */
+
+.cta{
+    background:#4CAF50;
+    color:white;
+    text-align:center;
+}
+
+.cta h2{
+    margin-bottom:20px;
+}
+
+.cta-buttons{
+    margin-top:20px;
+}
+
+.cta-buttons a{
+    display:inline-block;
+    margin:10px;
+    background:#FFC107;
+    color:black;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:5px;
+    font-weight:600;
+}
+
+/* CONTACT */
+
+.contact-form{
+    max-width:700px;
+    margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.contact-form button{
+    background:#2E7D32;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#1b5e20;
+}
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.social-links{
+    margin-top:15px;
+}
+
+.social-links a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.social-links a:hover{
+    color:#FFC107;
+}
+
+/* FADE ANIMATION */
+
+.fade-in{
+    animation:fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:10px;
+    }
+
+    .hero-content h1{
+        font-size:40px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">InAmigos Foundation</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact-form">Contact</a></li>
+    </ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content fade-in">
+
+        <h1>InAmigos Foundation</h1>
+
+        <p>
+            Uniting Minds for Change and Building a Better Tomorrow
+        </p>
+
+        <a href="#contact-form" class="btn">
+            Become a Volunteer
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="section-title fade-in">About Us</h2>
+
+    <div class="about fade-in">
+
+        <p>
+            InAmigos Foundation is a non-profit organization dedicated
+            to creating positive social impact through education,
+            women empowerment, environmental sustainability,
+            animal welfare, and community development.
+            Through meaningful projects and volunteer-driven initiatives,
+            the foundation strives to uplift communities and build
+            a more compassionate society.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2 class="section-title fade-in">Our Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="card fade-in">
+            <h3>Seva</h3>
+            <p>Food distribution and support for underprivileged communities.</p>
+        </div>
+
+        <div class="card fade-in">
+            <h3>BachpanShala</h3>
+            <p>Providing quality education opportunities for children.</p>
+        </div>
+
+        <div class="card fade-in">
+            <h3>Jeev</h3>
+            <p>Animal welfare, rescue initiatives, and awareness programs.</p>
+        </div>
+
+        <div class="card fade-in">
+            <h3>Udaan</h3>
+            <p>Empowering women through education and skill development.</p>
+        </div>
+
+        <div class="card fade-in">
+            <h3>Prakriti</h3>
+            <p>Environmental conservation and tree plantation drives.</p>
+        </div>
+
+        <div class="card fade-in">
+            <h3>Vikas</h3>
+            <p>Youth development, employability skills, and career guidance.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- IMPACT -->
+
+<section id="impact" class="impact">
+
+    <h2 class="section-title">Our Impact</h2>
+
+    <div class="impact-stats">
+
+        <div class="stat">
+            <h2>50K+</h2>
+            <p>Meals Distributed</p>
+        </div>
+
+        <div class="stat">
+            <h2>20K+</h2>
+            <p>Trees Planted</p>
+        </div>
+
+        <div class="stat">
+            <h2>900+</h2>
+            <p>Women Empowered</p>
+        </div>
+
+        <div class="stat">
+            <h2>1000+</h2>
+            <p>Volunteers Engaged</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TEAM -->
+
+<section id="team">
+
+    <h2 class="section-title fade-in">Meet Our Volunteers</h2>
+
+    <div class="team-container">
+
+        <!-- Volunteer 1 -->
+        <div class="team-card fade-in">
+            <img src="imagesfaiz-khan.png" alt="Faiz Khan">
+
+            <h3>Faiz Khan</h3>
+
+            <p>
+                Volunteer Supervisor<br>
+                Uttar Pradesh
+            </p>
+        </div>
+
+        <!-- Volunteer 2 -->
+        <div class="team-card fade-in">
+            <img src="imagesmanavi-jaiswal.png" alt="Manavi Jaiswal">
+
+            <h3>Manavi Jaiswal</h3>
+
+            <p>
+                Junior Volunteer Associate
+            </p>
+        </div>
+
+        <!-- Volunteer 3 -->
+        <div class="team-card fade-in">
+            <img src="imagesakash.png" alt="Akash">
+
+            <h3>Akash</h3>
+
+            <p>
+                Volunteer Associate
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+    <h2 class="section-title fade-in">Gallery</h2>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80">
+
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80">
+
+        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=900&q=80">
+
+        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80">
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <h2>Together We Can Make A Difference</h2>
+
+    <p>
+        Join InAmigos Foundation and become part of a movement
+        creating positive social change across India.
+    </p>
+
+    <div class="cta-buttons">
+
+        <a href="#">Join Us</a>
+
+        <a href="#">Volunteer</a>
+
+        <a href="#">Support Our Cause</a>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact-form">
+
+    <h2 class="section-title fade-in">Get In Touch</h2>
+
+    <form class="contact-form fade-in">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <input type="text" placeholder="Subject">
+
+        <textarea rows="6" placeholder="Your Message"></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>Connect With Us</h3>
+
+    <div class="social-links">
+
+        <a href="https://www.instagram.com/inamigosfoundation/" target="_blank">
+            Instagram
+        </a>
+
+        <a href="https://www.linkedin.com/company/inamigos-foundation/" target="_blank">
+            LinkedIn
+        </a>
+
+        <a href="https://inamigosfoundation.org.in/" target="_blank">
+            Website
+        </a>
+
+    </div>
+
+    <br>
+
+    <p>
+        © 2026 InAmigos Foundation | Creating Positive Change Together
+    </p>
+
+</footer>
+
+</body>
+</html>
+```
